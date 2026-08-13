@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: a505cc386a926ac4082e9668342a87c9
+timeCreated: 1534789655
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: -1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126995
+  packageName: Clothing store - interior and props
+  packageVersion: 2.0
+  assetPath: Assets/Clothing store - interior and props/models/materials/T_shirt
+    10.mat
+  uploadId: 612924

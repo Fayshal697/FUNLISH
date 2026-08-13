@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/NEW/MainMenu2.unity
+    guid: db866a997be536744a566e95b7b52e97
+  - enabled: 1
+    path: Assets/Scenes/Bab1_Caffee.unity
+    guid: 73119ea9ebdfd4f4dbb28d296162982b
+  - enabled: 1
+    path: Assets/Scenes/Bab2_Klinik.unity
+    guid: 91f37ab6a870fe24c99875cadc40eadd
+  - enabled: 1
+    path: Assets/Scenes/Bab3_Peternakan.unity
+    guid: 350655c800a14c74eba36b0c0fd717fc
+  - enabled: 1
+    path: Assets/Scenes/Bab4_Distro.unity
+    guid: 2a163a69dc665ad41b7a98f112cf498a
+  - enabled: 1
+    path: Assets/Scenes/Bab5_LabBiologi.unity
+    guid: 06b14238e785d3648bd18a2803939307
+  - enabled: 1
+    path: Assets/Scenes/Bab6_Kamar.unity
+    guid: ff4e34304a8397c448d989d2726948ee
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level1.unity
+    guid: 2fd30cc0b5ef1ad42885a026288cc955
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level2.unity
+    guid: a316b0ef8ac9cb647bbdb29a7693cba5
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level3.unity
+    guid: 61a37c2b79281b54d9c4d67c2b9d5dc1
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level4.unity
+    guid: 58e0e8f063a71da45bf7d10f82d04251
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level5.unity
+    guid: 80391e14b4095b94cbdce4114d095894
+  - enabled: 1
+    path: Assets/Scenes/NEW/FinalQuiz2_Level6.unity
+    guid: 36995f4751f5dfa4eb45c5f1fe59d966
+  - enabled: 1
+    path: Assets/Scenes/NEW/Minigame.unity
+    guid: cabcc1ab6dcd253438489c45d8e62198
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

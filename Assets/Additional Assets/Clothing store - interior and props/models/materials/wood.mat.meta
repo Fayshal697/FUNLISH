@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 53887d51dac20954c8d33e23c88f68e5
+timeCreated: 1535208473
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126995
+  packageName: Clothing store - interior and props
+  packageVersion: 2.0
+  assetPath: Assets/Clothing store - interior and props/models/materials/wood.mat
+  uploadId: 612924

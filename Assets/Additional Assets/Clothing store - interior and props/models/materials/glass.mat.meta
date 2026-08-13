@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f07226672fd6ce64aa818f9fde67897a
+timeCreated: 1535219146
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126995
+  packageName: Clothing store - interior and props
+  packageVersion: 2.0
+  assetPath: Assets/Clothing store - interior and props/models/materials/glass.mat
+  uploadId: 612924

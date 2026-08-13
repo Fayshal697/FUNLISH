@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 01204346feff9f5459b111301567a15e
+timeCreated: 1534788755
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126995
+  packageName: Clothing store - interior and props
+  packageVersion: 2.0
+  assetPath: Assets/Clothing store - interior and props/models/prefab/lamp.prefab
+  uploadId: 612924

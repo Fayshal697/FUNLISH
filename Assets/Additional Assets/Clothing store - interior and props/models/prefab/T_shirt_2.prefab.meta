@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5b6302f68dd3f6d49997b6bc9a90800e
+timeCreated: 1534789434
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 126995
+  packageName: Clothing store - interior and props
+  packageVersion: 2.0
+  assetPath: Assets/Clothing store - interior and props/models/prefab/T_shirt_2.prefab
+  uploadId: 612924
